@@ -32,7 +32,7 @@ Harmonized July–August 2022 NDMI anomalies reveal marked spatial heterogeneity
 * **Central Plateau Core:** The inner beech stands surrounding the central basin largely remained within normal moisture variability (`-1.0 < Z < +1.0`, white to light blue).
 * **South-Eastern Sector:** Severe negative NDMI anomalies (`Z ≤ -1.5`, dark red) are heavily concentrated across the south-eastern portion of the study area, indicating acute localized foliar water deficit.
 
-![Summer 2022 NDMI Z-Score](figures/01_cansiglio_ndmi_zscore_summer2022.png)
+![Summer 2022 NDMI Z-Score](figures/01_cansiglio_ndi_zscore_summer2022.png)
 
 ### Multi-Annual Phenological & Moisture Trajectory (2018–2023)
 Comparing the harmonized seasonal trajectories highlights the complementary sensitivity of structural (NDVI) and moisture-based (NDMI) spectral indices in *Fagus sylvatica* forests:
