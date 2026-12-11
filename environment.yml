@@ -1,0 +1,15 @@
+name: eo-drought
+channels:
+  - conda-forge
+dependencies:
+  - stackstac
+  - dask
+  - geopandas
+  - xarray
+  - matplotlib
+  - rioxarray
+  - planetary-computer
+  - ipykernel
+  - python=3.11
+  - pystac-client
+prefix: /Users/nicola/miniforge3/envs/eo-drought
